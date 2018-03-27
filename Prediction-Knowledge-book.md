@@ -4,3 +4,7 @@ https://www.analyticsvidhya.com/blog/2016/10/17-ultimate-data-science-projects-t
 ----------------------------------------------------------------------------------------------------------------------------
 //udemy course
 https://www.udemy.com/apache-spark-with-python-big-data-with-pyspark-and-spark/learn/v4/content
+
+----------------------------------------------------------------------------------------------------------------------------
+//why feature Scaling
+http://sebastianraschka.com/Articles/2014_about_feature_scaling.html
