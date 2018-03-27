@@ -8,3 +8,7 @@ https://www.udemy.com/apache-spark-with-python-big-data-with-pyspark-and-spark/l
 ----------------------------------------------------------------------------------------------------------------------------
 //why feature Scaling
 http://sebastianraschka.com/Articles/2014_about_feature_scaling.html
+
+----------------------------------------------------------------------------------------------------------------------------
+//Time series
+https://www.analyticsvidhya.com/blog/2016/02/time-series-forecasting-codes-python/
